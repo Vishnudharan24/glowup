@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Fixed the "Before saved" message in Chrome being out of sight on small screens.
+
 ## 1.0.1
 
 - Added a logo.

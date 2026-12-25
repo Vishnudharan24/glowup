@@ -324,7 +324,7 @@ function showToast(text) {
     position: 'fixed',
     zIndex: 2147483647,
     left: '50%',
-    bottom: '32px',
+    top: '24px', // the bottom of the page can be below the edge of a small screen
     transform: 'translateX(-50%)',
     padding: '12px 20px',
     borderRadius: '8px',
