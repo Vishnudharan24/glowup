@@ -2,9 +2,7 @@
 
 Take a before and an after shot of your localhost page, lined up exactly and joined into one image for your pull request or post.
 
-<!-- Replace the next line with a real image, using a full https:// address:
-![Before and after shots of a page, side by side](https://...) -->
-**[ Before/after image goes here ]**
+![A shipments dashboard before and after a redesign, side by side, captured with Glowup](images/before-after.png)
 
 ## How to use it
 

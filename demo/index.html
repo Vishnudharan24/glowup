@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harborline: Shipments</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <strong class="brand">Harborline</strong>
+  <a class="active" href="#">Shipments</a>
+  <a href="#">Orders</a>
+  <a href="#">Carriers</a>
+  <a href="#">Warehouses</a>
+  <a href="#">Invoices</a>
+  <a href="#">Reports</a>
+</nav>
+<main>
+  <header>
+    <div>
+      <h1>Shipments</h1>
+      <p>Week of 14 December, all warehouses</p>
+    </div>
+    <div class="actions">
+      <button>Export</button>
+      <button class="primary">New shipment</button>
+    </div>
+  </header>
+
+  <section class="stats">
+    <div><span>Shipped</span><b>2,184</b><em class="up">▲ 6.2%</em></div>
+    <div><span>On time</span><b>96.4%</b><em class="up">▲ 1.8 pts</em></div>
+    <div><span>Delayed</span><b>79</b><em class="up">▼ 31</em></div>
+    <div><span>Average delivery</span><b>2.4 days</b><em class="up">▼ 0.3 days</em></div>
+  </section>
+
+  <section class="panels">
+    <div class="panel">
+      <h2>Shipped per day</h2>
+      <div class="chart" role="img" aria-label="Shipped per day: Mon 298, Tue 342, Wed 365, Thu 351, Fri 412, Sat 248, Sun 168">
+        <div style="--n: 298" title="Mon: 298"><i></i>Mon</div>
+        <div style="--n: 342" title="Tue: 342"><i></i>Tue</div>
+        <div style="--n: 365" title="Wed: 365"><i></i>Wed</div>
+        <div style="--n: 351" title="Thu: 351"><i></i>Thu</div>
+        <div style="--n: 412" title="Fri: 412"><i><u>412</u></i>Fri</div>
+        <div style="--n: 248" title="Sat: 248"><i></i>Sat</div>
+        <div style="--n: 168" title="Sun: 168"><i><u>168</u></i>Sun</div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Latest shipments</h2>
+      <table>
+        <thead><tr><th>Number</th><th>Customer</th><th>Status</th><th>Due</th></tr></thead>
+        <tbody>
+          <tr><td>HL-20486</td><td>Pinecrest Supply</td><td><span class="tag moving">➜ In transit</span></td><td>22 Dec</td></tr>
+          <tr><td>HL-20485</td><td>Alder Medical</td><td><span class="tag done">✓ Delivered</span></td><td>20 Dec</td></tr>
+          <tr><td>HL-20484</td><td>Quillon Retail</td><td><span class="tag late">! Delayed</span></td><td>19 Dec</td></tr>
+          <tr><td>HL-20483</td><td>Tessaro Foods</td><td><span class="tag done">✓ Delivered</span></td><td>20 Dec</td></tr>
+          <tr><td>HL-20482</td><td>Fenwick &amp; Dale</td><td><span class="tag moving">➜ In transit</span></td><td>23 Dec</td></tr>
+          <tr><td>HL-20481</td><td>Brightwater Labs</td><td><span class="tag done">✓ Delivered</span></td><td>19 Dec</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>

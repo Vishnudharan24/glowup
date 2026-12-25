@@ -3,7 +3,7 @@
   "displayName": "Glowup: Before/After UI Shots",
   "description": "Capture your localhost page before and after a change, joined into one image for pull requests and posts.",
   "version": "1.0.0",
-  "publisher": "your-publisher-id",
+  "publisher": "Vishnudharan",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/Vishnudharan24/glowup.git" },
   "bugs": { "url": "https://github.com/Vishnudharan24/glowup/issues" },
