@@ -1,0 +1,57 @@
+{
+  "name": "glowup",
+  "displayName": "Glowup: Before/After UI Shots",
+  "description": "Capture your localhost page before and after a change, joined into one image for pull requests and posts.",
+  "version": "1.0.0",
+  "publisher": "your-publisher-id",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Vishnudharan24/glowup.git" },
+  "bugs": { "url": "https://github.com/Vishnudharan24/glowup/issues" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "keywords": ["screenshot", "before after", "frontend", "pull request", "localhost"],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "glowup.open", "title": "Open Page", "category": "Glowup" },
+      { "command": "glowup.capture", "title": "Capture Before / After", "category": "Glowup" },
+      { "command": "glowup.reset", "title": "Start Over", "category": "Glowup" }
+    ],
+    "keybindings": [
+      { "command": "glowup.capture", "key": "ctrl+alt+g", "mac": "cmd+alt+g" }
+    ],
+    "configuration": {
+      "title": "Glowup",
+      "properties": {
+        "glowup.chromePath": {
+          "type": "string",
+          "default": "",
+          "scope": "application",
+          "ignoreSync": true,
+          "description": "Path to Chrome, Edge or Brave. Leave empty to use the installed Chrome."
+        },
+        "glowup.showTag": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"made with Glowup\" tag on the image."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.js",
+    "test": "node --test \"test/*.test.js\"",
+    "vscode:prepublish": "npm run build",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "puppeteer-core": "24.32.0"
+  }
+}
