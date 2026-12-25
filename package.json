@@ -2,29 +2,67 @@
   "name": "glowup",
   "displayName": "Glowup: Before/After UI Shots",
   "description": "Capture your localhost page before and after a change, joined into one image for pull requests and posts.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "Vishnudharan",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/Vishnudharan24/glowup.git" },
-  "bugs": { "url": "https://github.com/Vishnudharan24/glowup/issues" },
-  "engines": { "vscode": "^1.90.0" },
-  "categories": ["Other"],
-  "keywords": ["screenshot", "before after", "frontend", "pull request", "localhost"],
-  "extensionKind": ["ui"],
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vishnudharan24/glowup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vishnudharan24/glowup/issues"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "screenshot",
+    "before after",
+    "frontend",
+    "pull request",
+    "localhost"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
   "capabilities": {
-    "untrustedWorkspaces": { "supported": true },
+    "untrustedWorkspaces": {
+      "supported": true
+    },
     "virtualWorkspaces": true
   },
   "main": "./dist/extension.js",
-  "activationEvents": ["onStartupFinished"],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "contributes": {
     "commands": [
-      { "command": "glowup.open", "title": "Open Page", "category": "Glowup" },
-      { "command": "glowup.capture", "title": "Capture Before / After", "category": "Glowup" },
-      { "command": "glowup.reset", "title": "Start Over", "category": "Glowup" }
+      {
+        "command": "glowup.open",
+        "title": "Open Page",
+        "category": "Glowup"
+      },
+      {
+        "command": "glowup.capture",
+        "title": "Capture Before / After",
+        "category": "Glowup"
+      },
+      {
+        "command": "glowup.reset",
+        "title": "Start Over",
+        "category": "Glowup"
+      }
     ],
     "keybindings": [
-      { "command": "glowup.capture", "key": "ctrl+alt+g", "mac": "cmd+alt+g" }
+      {
+        "command": "glowup.capture",
+        "key": "ctrl+alt+g",
+        "mac": "cmd+alt+g"
+      }
     ],
     "configuration": {
       "title": "Glowup",

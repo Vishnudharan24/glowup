@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Added a logo.
+
 ## 1.0.0
 
 First version.

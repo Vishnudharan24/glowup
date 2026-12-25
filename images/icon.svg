@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="after" x1="128" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5f5c8"/>
+      <stop offset="1" stop-color="#35c77c"/>
+    </linearGradient>
+  </defs>
+  <!-- Before: dull, with square corners. After: bright and round. -->
+  <path d="M8 8H128V248H8Z" fill="#59626f"/>
+  <path d="M128 8H176A72 72 0 0 1 248 80V176A72 72 0 0 1 176 248H128Z" fill="url(#after)"/>
+  <!-- One arrow pointing up, half in each. -->
+  <path d="M128 54L56 128H102V202H128Z" fill="#a3acb8"/>
+  <path d="M128 54L200 128H154V202H128Z" fill="#0c2a1b"/>
+</svg>
